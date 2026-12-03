@@ -178,34 +178,7 @@ window.SONGS = [
     "Last Christmas, I gave you my heart",
     "But the very next day, you gave it away",
     "This year, to save me from tears",
-    "I'll give it to someone special",
-
-    "Oh",
-    "Oh, my baby",
-    "Ooh-ooh",
-
-    "A [crowded] room, friends with [tired] eyes",
-    "I'm [hiding] from you and your soul of [ice]",
-    "My God, I thought you were someone to [rely] on",
-    "Me? I guess I was a [shoulder] to cry on",
-    "A face on a [lover] with a fire in his heart",
-    "A man [undercover], but you tore him [apart]",
-    "Ooh-ooh",
-    "Now I've found a real [love], you'll never fool me again",
-
-    "Last Christmas, I gave you my heart",
-    "But the very next day, you gave it away (You gave it away)",
-    "This year, to save me from tears",
-    "I'll give it to someone special",
-    "Last Christmas, I gave you my heart (Gave you my heart)",
-    "But the very next day, you gave it away (You gave me away, oh)",
-    "This year, to save me from tears",
-    "I'll give it to someone special",
-
-    "Face on a lover with a fire in his heart (I gave you my heart, oh)",
-    "A man undercover, but you tore him apart",
-    "Maybe next [year]",
-    "I'll give it to someone, I'll give it to someone [special]"
+    "I'll give it to someone special"
   ]
 }
 ];
